@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مخاطر الإنترنت</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+            animation: slideDown 0.8s ease-out;
+        }
+
+        .header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .topics-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .topic-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        .topic-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .topic-card h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+            transition: color 0.3s ease;
+        }
+
+        .topic-card:hover h2 {
+            color: white;
+        }
+
+        .topic-card .icon {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        .topic-card p {
+            color: #666;
+            line-height: 1.6;
+            font-size: 1em;
+            transition: color 0.3s ease;
+        }
+
+        .topic-card:hover p {
+            color: white;
+        }
+
+        .topic-card .read-more {
+            display: inline-block;
+            margin-top: 15px;
+            color: #667eea;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        .topic-card:hover .read-more {
+            color: white;
+            text-decoration: underline;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .topics-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .header h1 {
+                font-size: 2em;
+            }
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 2px solid #ddd;
+            color: white;
+            font-size: 0.9em;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>⚠️ مخاطر الإنترنت</h1>
+            <p>تعرّف على الأخطار التي تحيط بك أثناء استخدام الإنترنت</p>
+        </div>
+
+        <div class="topics-grid">
+            <!-- العنوان 1 -->
+            <div class="topic-card" onclick="openPage('phishing.html')">
+                <div class="icon">🎣</div>
+                <h2>التصيد الاحتيالي</h2>
+                <p>هجمات تهدف للحصول على بيانات شخصية وكلمات مرور من خلال رسائل وهمية...</p>
+                <span class="read-more">اقرأ المزيد →</span>
+            </div>
+
+            <!-- العنوان 2 -->
+            <div class="topic-card" onclick="openPage('cyberbullying.html')">
+                <div class="icon">😤</div>
+                <h2>التنمر الالكتروني</h2>
+                <p>استهداف الأشخاص بالسب والشتم والمضايقة من خلال المنصات الرقمية...</p>
+                <span class="read-more">اقرأ المزيد →</span>
+            </div>
+
+            <!-- العنوان 3 -->
+            <div class="topic-card" onclick="openPage('privacy.html')">
+                <div class="icon">🔒</div>
+                <h2>سرقة البيانات الشخصية</h2>
+                <p>تسرب المعلومات الحساسة مثل الصور والعناوين ورقم البطاقة...</p>
+                <span class="read-more">اقرأ المزيد →</span>
+            </div>
+
+            <!-- العنوان 4 -->
+            <div class="topic-card" onclick="openPage('addiction.html')">
+                <div class="icon">📱</div>
+                <h2>إدمان الإنترنت</h2>
+                <p>الاستخدام المفرط للإنترنت الذي يؤثر على الصحة والدراسة والحياة...</p>
+                <span class="read-more">اقرأ المزيد →</span>
+            </div>
+
+            <!-- العنوان 5 -->
+            <div class="topic-card" onclick="openPage('fraud.html')">
+                <div class="icon">💳</div>
+                <h2>الاحتيال المالي</h2>
+                <p>الخداع بهدف الحصول على أموال من خلال مواقع وهمية أو تطبيقات مزيفة...</p>
+                <span class="read-more">اقرأ المزيد →</span>
+            </div>
+
+            <!-- العنوان 6 -->
+            <div class="topic-card" onclick="openPage('harmful.html')">
+                <div class="icon">⚡</div>
+                <h2>المحتوى الضار</h2>
+                <p>التعرض لمحتوى عنيف وجنسي وإرهابي قد يؤثر على نفسية المستخدم...</p>
+                <span class="read-more">اقرأ المزيد →</span>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>تم تطوير هذا المشروع بواسطة: <strong>ALRAYAN.ELKHOLY</strong></p>
+        </div>
+    </div>
+
+    <script src="project.js"></script>
+</body>
+</html>
